@@ -1,0 +1,168 @@
+Log:
+2026-12-08 21:16:35.437 trollstorehelper[15120:628354] trollstorehelper invoked with arguments: (
+    install,
+    custom,
+    "/private/var/mobile/Containers/Shared/AppGroup/0823D831-6933-4681-9113-EF509EBE5350/File Provider Storage/Downloads/RXTikTok-v2.1.1-48.0.0.ipa"
+)
+2026-12-08 21:16:54.893 trollstorehelper[15120:628354] [installApp force = 0]
+2026-12-08 21:16:55.122 trollstorehelper[15120:628354] [dumpEntitlements] dumped {
+    "application-identifier" = "MSDD9W4QCP.com.zhiliaoapp.musically.OpenTikTok.Extension";
+    "com.apple.developer.team-identifier" = MSDD9W4QCP;
+    "get-task-allow" = 1;
+}
+2026-12-08 21:16:55.238 trollstorehelper[15120:628354] About to spawn ldid (/private/var/containers/Bundle/Application/4114666F-2137-4804-8C06-3F03627724F9/TrollStore.app/ldid) with args (
+    "-S/var/tmp/1DCD5DF0-F8BE-4D10-A70A-553ED1428828.plist",
+    "/private/var/tmp/FFDFC263-7FE9-481A-A258-B98D2346F869/Payload/TikTok.app/PlugIns/OpenTikTokSafariExtension.appex/OpenTikTokSafariExtension"
+)
+2026-12-08 21:16:55.358 trollstorehelper[15120:628354] ldid exited with status 0
+2026-12-08 21:16:55.358 trollstorehelper[15120:628354] - ldid error output start -
+2026-12-08 21:16:55.358 trollstorehelper[15120:628354] - ldid error output end -
+2026-12-08 21:16:55.665 trollstorehelper[15120:628354] [dumpEntitlements] dumped {
+    "application-identifier" = "MJ797D8U6F.com.zhiliaoapp.musically";
+    "aps-environment" = production;
+    "com.apple.developer.applesignin" =     (
+        Default
+    );
+    "com.apple.developer.associated-domains" =     (
+        "applinks:dm-me.tiktok.com",
+        "applinks:www.tiktok.me",
+        "applinks:tiktok.me",
+        "applinks:shop.tiktok.com",
+        "applinks:oec-api.tiktokv.com",
+        "applinks:v.tiktok.com",
+        "applinks:tiktok.com",
+        "applinks:www.tiktok.com",
+        "applinks:m.tiktok.com",
+        "applinks:vm.tiktok.com",
+        "applinks:snssdk1233.onelink.me",
+        "applinks:app-va.tiktokv.com",
+        "applinks:link.e.tiktok.com",
+        "applinks:us.tiktok.com",
+        "applinks:vt.tiktok.com",
+        "applinks:t.tiktok.com",
+        "applinks:in.tiktok.com",
+        "applinks:www.tiktok.in",
+        "applinks:www.tiktokv.com",
+        "webcredentials:tiktok.com",
+        "applinks:vt.tokopedia.com",
+        "applinks:www.tt.site",
+        "applinks:www.tt.inc",
+        "applinks:www.tt.fun",
+        "applinks:shop-uk.tiktokw.eu",
+        "applinks:shop-th.tiktok.com",
+        "applinks:shop-my.tiktok.com",
+        "applinks:shop-ph.tiktok.com",
+        "applinks:shop-sg.tiktok.com",
+        "applinks:shop-vn.tiktok.com",
+        "applinks:shop-id.tokopedia.com",
+        "applinks:www.tiklol.com",
+        "applinks:vt.tiklol.com",
+        "applinks:www.tik-global.com",
+        "applinks:vt.tik-global.com",
+        "applinks:www.tik-lol.com",
+        "applinks:vt.tik-lol.com",
+        "applinks:www.tik-to.com",
+        "applinks:vt.tik-to.com",
+        "applinks:www.tt-best.com",
+        "applinks:vt.tt-best.com",
+        "applinks:www.tt-in.com",
+        "applinks:vt.tt-in.com",
+        "applinks:www.tt-lol.com",
+        "applinks:vt.tt-lol.com",
+        "applinks:www.tt-mov.com",
+        "applinks:vt.tt-mov.com",
+        "applinks:www.tt-video.com",
+        "applinks:vt.tt-video.com",
+        "applinks:www.tikglobal.site",
+        "applinks:vt.tikglobal.site",
+        "applinks:www.tikin.site",
+        "applinks:vt.tikin.site",
+        "applinks:www.tiklol.site",
+        "applinks:vt.tiklol.site",
+        "applinks:www.tikvideo.site",
+        "applinks:vt.tikvideo.site",
+        "applinks:www.ttbest.site",
+        "applinks:vt.ttbest.site",
+        "applinks:www.ttco.site",
+        "applinks:vt.ttco.site",
+        "applinks:www.ttcool.site",
+        "applinks:vt.ttcool.site",
+        "applinks:www.ttin.site",
+        "applinks:vt.ttin.site",
+        "applinks:www.ttlol.site",
+        "applinks:vt.ttlol.site",
+        "applinks:www.ttmov.site",
+        "applinks:vt.ttmov.site",
+        "applinks:www.ttnews.site",
+        "applinks:vt.ttnews.site",
+        "applinks:mdmz4.onelink.me",
+        "applinks:mzrgq.onelink.me",
+        "applinks:mxamv.onelink.me",
+        "applinks:mz8iw.onelink.me",
+        "applinks:mduzv.onelink.me",
+        "applinks:mdti8.onelink.me",
+        "applinks:mxblk.onelink.me",
+        "applinks:mh64d.onelink.me",
+        "applinks:mmlxe.onelink.me",
+        "applinks:mie90.onelink.me",
+        "applinks:mwriw.onelink.me",
+        "applinks:m1dv5.onelink.me",
+        "applinks:m5lh2.onelink.me",
+        "applinks:mcr82.onelink.me",
+        "applinks:m5r6a.onelink.me",
+        "applinks:mf8fg.onelink.me",
+        "applinks:mxnri.onelink.me",
+        "applinks:mtpr3.onelink.me",
+        "applinks:mr242.onelink.me",
+        "applinks:md3rd.onelink.me"
+    );
+    "com.apple.developer.declared-age-range" = 1;
+    "com.apple.developer.group-session" = 1;
+    "com.apple.developer.in-app-payments" =     (
+        "merchant.com.ecommerce.applepay",
+        "merchant.com.ttls.applepay"
+    );
+    "com.apple.developer.in-app-payments-delegate" = 1;
+    "com.apple.developer.kernel.extended-virtual-addressing" = 1;
+    "com.apple.developer.kernel.increased-memory-limit" = 1;
+    "com.apple.developer.networking.multicast" = 1;
+    "com.apple.developer.networking.wifi-info" = 1;
+    "com.apple.developer.pass-type-identifiers" =     (
+        "MJ797D8U6F.*"
+    );
+    "com.apple.developer.payment-pass-provisioning" = 1;
+    "com.apple.developer.siri" = 1;
+    "com.apple.developer.storekit.request-data" = 1;
+    "com.apple.developer.team-identifier" = MJ797D8U6F;
+    "com.apple.developer.usernotifications.communication" = 1;
+    "com.apple.developer.usernotifications.time-sensitive" = 1;
+    "com.apple.security.application-groups" =     (
+        "group.com.zhiliaoapp.shared",
+        "group.test.zhiliaoapp.shared",
+        "group.dev.zhiliaoapp.shared"
+    );
+    "keychain-access-groups" =     (
+        "MJ797D8U6F.com.zhiliaoapp.musically.test",
+        "MJ797D8U6F.com.zhiliaoapp.musically",
+        "MJ797D8U6F.com.zhiliaoapp.shared",
+        "MJ797D8U6F.com.zhiliaoapp.musically.dev",
+        "MJ797D8U6F.com.chainlogin",
+        "MJ797D8U6F.com.chainassociate"
+    );
+}
+2026-12-08 21:16:55.680 trollstorehelper[15120:628354] About to spawn ldid (/private/var/containers/Bundle/Application/4114666F-2137-4804-8C06-3F03627724F9/TrollStore.app/ldid) with args (
+    "-S/var/tmp/335E1E6A-8B56-471B-A0A0-E56BA79AA0CC.plist",
+    "/private/var/tmp/FFDFC263-7FE9-481A-A258-B98D2346F869/Payload/TikTok.app/TikTok"
+)
+2026-12-08 21:16:55.699 trollstorehelper[15120:628354] ldid exited with status 0
+2026-12-08 21:16:55.699 trollstorehelper[15120:628354] - ldid error output start -
+2026-12-08 21:16:55.699 trollstorehelper[15120:628354] - ldid error output end -
+2026-12-08 21:16:55.821 trollstorehelper[15120:628354] About to spawn ldid (/private/var/containers/Bundle/Application/4114666F-2137-4804-8C06-3F03627724F9/TrollStore.app/ldid) with args (
+    "-s",
+    "/var/tmp/FFDFC263-7FE9-481A-A258-B98D2346F869/Payload/TikTok.app"
+)
+2026-12-08 21:17:05.257 trollstorehelper[15120:628354] ldid exited with status 1
+2026-12-08 21:17:05.257 trollstorehelper[15120:628354] - ldid error output start -
+2026-12-08 21:17:05.258 trollstorehelper[15120:628354] ldid.cpp(2817): _assert(): target.sputn(data, writ) == writ
+2026-12-08 21:17:05.259 trollstorehelper[15120:628354] - ldid error output end -
+2026-12-08 21:17:06.727 trollstorehelper[15120:628354] trollstorehelper returning 175
